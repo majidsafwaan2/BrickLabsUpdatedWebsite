@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BrickLabs Website
 
-## Getting Started
+A premium, modern website for the BrickLabs Lego Technic community featuring 1000+ build guides, competitions, forums, and AI-powered assistance.
 
-First, run the development server:
+## 🚀 Quick Start
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📋 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **1000+ Build Library**: Comprehensive guides with engineering principles
+- **3D Animations**: Spline-powered LEGO brick stacking animation
+- **Competition Platform**: "Build Your Dreams" competition system
+- **Community Forum**: Discussion platform with categories
+- **AI Chatbot**: Google Gemini-powered assistant
+- **Responsive Design**: Mobile-first with modern UI/UX
+- **TikTok Integration**: Optimized build guides for short-form content
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠 Tech Stack
 
-## Learn More
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Spline (3D animations)
+- Google Gemini API
+- Lucide React Icons
 
-To learn more about Next.js, take a look at the following resources:
+## 📁 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+bricklabs-app/
+├── app/              # Next.js pages
+├── components/        # React components
+├── data/             # Static data (1000+ articles)
+├── lib/              # Utilities
+└── public/           # Static assets
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔧 Environment Variables
 
-## Deploy on Vercel
+Create `.env.local`:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```env
+GEMINI_API_KEY=your_gemini_api_key
+NEXT_PUBLIC_SPLINE_SCENE_URL=your_spline_scene_url
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Deployment
+
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for Vercel deployment instructions.
+
+## 🎨 Design
+
+- Fonts: Poppins (headings) + Inter (body) - matching LEGO Education style
+- Colors: LEGO red (#FF0000), beige, sand
+- Design System: Figma-inspired tokens
+
+## 📝 License
+
+MIT
