@@ -3,54 +3,40 @@
 import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { BookOpen, Trophy, Heart, Users } from 'lucide-react'
-import { SplineLegoBrick } from '@/components/SplineLegoBrick'
 import { ScrollReveal } from '@/components/ScrollReveal'
 import { Card } from '@/components/ui/Card'
 
 export default function Home() {
   return (
     <div className="min-h-screen">
-      {/* Hero Section with 3D Animation */}
+      {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-primary-beige to-primary-sand py-20 overflow-hidden">
         <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Left: Text Content */}
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="z-10 text-center lg:text-left"
-            >
-              <div className="w-24 h-24 mx-auto lg:mx-0 mb-8 rounded-full overflow-hidden border-4 border-primary-red flex items-center justify-center bg-primary-beige">
-                <div className="w-16 h-8 bg-primary-red rounded-sm"></div>
-              </div>
-              <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 font-heading">
-                Welcome to <span className="text-gradient">BrickLabs</span>
-              </h1>
-              <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto lg:mx-0">
-                Build, learn, and compete with the ultimate Lego Technic community. 
-                Discover engineering principles through hands-on building.
-              </p>
-              <div className="flex gap-4 justify-center lg:justify-start">
-                <Link href="/library" className="btn-primary">
-                  Explore Library
-                </Link>
-                <Link href="/competition" className="btn-secondary">
-                  Join Competition
-                </Link>
-              </div>
-            </motion.div>
-            
-            {/* Right: 3D Animation */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="relative h-[400px] lg:h-[600px]"
-            >
-              <SplineLegoBrick className="w-full h-full" />
-            </motion.div>
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="text-center max-w-4xl mx-auto"
+          >
+            <div className="w-24 h-24 mx-auto mb-8 rounded-full overflow-hidden border-4 border-primary-red flex items-center justify-center bg-primary-beige">
+              <div className="w-16 h-8 bg-primary-red rounded-sm"></div>
+            </div>
+            <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 font-heading">
+              Welcome to <span className="text-gradient">BrickLabs</span>
+            </h1>
+            <p className="text-xl text-gray-700 mb-8 max-w-2xl mx-auto">
+              Build, learn, and compete with the ultimate Lego Technic community. 
+              Discover engineering principles through hands-on building.
+            </p>
+            <div className="flex gap-4 justify-center">
+              <Link href="/library" className="btn-primary">
+                Explore Library
+              </Link>
+              <Link href="/competition" className="btn-secondary">
+                Join Competition
+              </Link>
+            </div>
+          </motion.div>
         </div>
       </section>
 
